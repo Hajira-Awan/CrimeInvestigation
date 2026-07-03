@@ -1,0 +1,221 @@
+{
+  "counters": {
+    "case": 6,
+    "detective": 3,
+    "expert": 3,
+    "suspect": 5,
+    "evidence": 5
+  },
+  "detectives": [
+    {
+      "id": 1,
+      "name": "Hajira Awan",
+      "contact": "0335-8594947",
+      "rank": "Inspector",
+      "cases_solved": 12
+    },
+    {
+      "id": 2,
+      "name": "Sherlock Holmes",
+      "contact": "221B Baker St",
+      "rank": "Consulting Detective",
+      "cases_solved": 56
+    }
+  ],
+  "experts": [
+    {
+      "id": 1,
+      "name": "Abdul Rehman",
+      "contact": "0312-8201030129",
+      "specialization": "DNA Analysis"
+    },
+    {
+      "id": 2,
+      "name": "Dr. John Watson",
+      "contact": "London",
+      "specialization": "Medical Examiner"
+    }
+  ],
+  "suspects": [
+    {
+      "id": 1,
+      "name": "Naba Gohar",
+      "description": "bubbles",
+      "status": "Arrested"
+    },
+    {
+      "id": 2,
+      "name": "James Moriarty",
+      "description": "Criminal mastermind",
+      "status": "At Large"
+    },
+    {
+      "id": 3,
+      "name": "Irene Adler",
+      "description": "The Woman",
+      "status": "Questioned"
+    },
+    {
+      "id": 4,
+      "name": "Enola",
+      "description": "Suspiciously roaming around",
+      "status": "Under Investigation"
+    }
+  ],
+  "evidences": [
+    {
+      "id": 1,
+      "type": "Weapon",
+      "details": "Water Gun",
+      "location": "Murder place"
+    },
+    {
+      "id": 2,
+      "type": "Chemical",
+      "details": "Unknown poison vial",
+      "location": "Dartmoor"
+    },
+    {
+      "id": 3,
+      "type": "Document",
+      "details": "Compromising photograph",
+      "location": "Briony Lodge"
+    },
+    {
+      "id": 4,
+      "type": "FingerPrint",
+      "details": "fingerprint in museum",
+      "location": "museum"
+    }
+  ],
+  "cases": [
+    {
+      "id": 1,
+      "title": "Murder Of Jellyfish",
+      "crime_type": "Murder",
+      "date": "03/07/2026",
+      "status": "closed",
+      "detective_id": 1,
+      "suspect_ids": [
+        1
+      ],
+      "evidence_ids": [
+        1
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Acid Throwing Incident",
+      "crime_type": "Assault",
+      "date": "09/06/2026",
+      "status": "Open",
+      "detective_id": null,
+      "suspect_ids": [],
+      "evidence_ids": []
+    },
+    {
+      "id": 3,
+      "title": "The Hound of the Baskervilles",
+      "crime_type": "Murder",
+      "date": "15/07/2026",
+      "status": "Under Investigation",
+      "detective_id": 2,
+      "suspect_ids": [
+        2
+      ],
+      "evidence_ids": [
+        2
+      ]
+    },
+    {
+      "id": 4,
+      "title": "A Scandal in Bohemia",
+      "crime_type": "Blackmail",
+      "date": "20/07/2026",
+      "status": "Closed",
+      "detective_id": 2,
+      "suspect_ids": [
+        3
+      ],
+      "evidence_ids": [
+        3
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Diamond Museum Theft",
+      "crime_type": "Theft",
+      "date": "08/05/2026",
+      "status": "Open",
+      "detective_id": 1,
+      "suspect_ids": [
+        4
+      ],
+      "evidence_ids": [
+        4
+      ]
+    }
+  ],
+  "activity": [
+    {
+      "msg": "Evidence #4 linked to case #5",
+      "time": "07:25 PM",
+      "color": "purple"
+    },
+    {
+      "msg": "Evidence uploaded: FingerPrint",
+      "time": "07:24 PM",
+      "color": "purple"
+    },
+    {
+      "msg": "Suspect Enola linked to case #5",
+      "time": "07:24 PM",
+      "color": "red"
+    },
+    {
+      "msg": "Suspect added: Enola",
+      "time": "07:24 PM",
+      "color": "red"
+    },
+    {
+      "msg": "Detective Hajira Awan assigned to case #5",
+      "time": "07:23 PM",
+      "color": "green"
+    },
+    {
+      "msg": "New case added: Diamond Museum Theft",
+      "time": "07:23 PM",
+      "color": "yellow"
+    },
+    {
+      "msg": "New case added: A Scandal in Bohemia",
+      "time": "12:05 PM",
+      "color": "yellow"
+    },
+    {
+      "msg": "Detective Sherlock Holmes assigned to case #3",
+      "time": "12:00 PM",
+      "color": "green"
+    },
+    {
+      "msg": "New case added: Acid Throwing Incident",
+      "time": "09:52 PM",
+      "color": "yellow"
+    },
+    {
+      "msg": "Evidence #1 linked to case #1",
+      "time": "11:32 AM",
+      "color": "purple"
+    },
+    {
+      "msg": "Suspect Naba Gohar linked to case #1",
+      "time": "11:32 AM",
+      "color": "red"
+    },
+    {
+      "msg": "Detective Hajira Awan assigned to case #1",
+      "time": "11:32 AM",
+      "color": "green"
+    }
+  ]
+}
